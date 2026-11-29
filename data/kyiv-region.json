@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-11-29T06:25:34.827Z",
+  "lastUpdated": "2026-11-29T06:30:40.973Z",
   "fact": {
     "data": {
       "1795903200": {
@@ -91,7 +91,7 @@
           "6": "yes",
           "7": "yes",
           "8": "yes",
-          "9": "yes",
+          "9": "first",
           "10": "yes",
           "11": "yes",
           "12": "yes",
@@ -117,7 +117,7 @@
           "6": "yes",
           "7": "no",
           "8": "no",
-          "9": "no",
+          "9": "first",
           "10": "yes",
           "11": "yes",
           "12": "yes",
@@ -143,7 +143,7 @@
           "6": "yes",
           "7": "yes",
           "8": "yes",
-          "9": "yes",
+          "9": "first",
           "10": "yes",
           "11": "yes",
           "12": "yes",
@@ -247,7 +247,7 @@
           "6": "yes",
           "7": "yes",
           "8": "yes",
-          "9": "yes",
+          "9": "second",
           "10": "no",
           "11": "no",
           "12": "no",
@@ -299,8 +299,8 @@
           "6": "yes",
           "7": "yes",
           "8": "yes",
-          "9": "yes",
-          "10": "yes",
+          "9": "second",
+          "10": "no",
           "11": "no",
           "12": "no",
           "13": "no",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "29.11.2026 08:15",
+    "update": "29.11.2026 08:27",
     "today": 1795903200
   },
   "preset": {
@@ -2695,19 +2695,19 @@
         }
       }
     },
-    "updateFact": "29.11.2026 08:15"
+    "updateFact": "29.11.2026 08:27"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-29T06:25:34.827Z",
-    "attempt": 56623
+    "at": "2026-11-29T06:30:40.972Z",
+    "attempt": 56624
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "d85be8204fc4a7bb3eaf4d790979cc4eeabbe33029bb7146504f29b1047fec65"
+    "contentHash": "ed1a9caa4a8c2e40d1a4a3ceb4b929ce00673ec32465a01025de0a04e3bfb0de"
   },
   "emergency": {
     "active": false,
