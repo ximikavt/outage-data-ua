@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-03T08:35:38.716Z",
+  "lastUpdated": "2026-12-03T08:40:49.889Z",
   "fact": {
     "data": {
       "1796248800": {
@@ -2702,18 +2702,13 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-03T08:35:38.716Z",
-    "attempt": 57781
+    "at": "2026-12-03T08:40:49.889Z",
+    "attempt": 57782
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "5f2c6f05e885e8325c5bd0f0dec4f096f270cddffa133288393c1eba98ceba0d"
+    "contentHash": "4f6918079b4e8e696eb9d78388974e0206c69dadef559a02aef48b1f395a5690"
   },
-  "emergency": {
-    "active": true,
-    "schedulesSuspended": false,
-    "summary": "За розпорядженням НЕК Укренерго в Бучанському та Вишгородському районах застосовуються екстрені відключення.",
-    "text": "За розпорядженням НЕК Укренерго в Бучанському та Вишгородському районах застосовуються екстрені відключення.\nВ інших районах діють графіки стабілізаційних відключень."
-  },
+  "emergency": null,
   "regionAffiliation": "Київська обл."
 }
