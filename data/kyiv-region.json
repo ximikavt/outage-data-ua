@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-05T03:50:36.158Z",
+  "lastUpdated": "2026-12-05T03:55:38.468Z",
   "fact": {
     "data": {
       "1796421600": {
@@ -11,7 +11,7 @@
           "4": "yes",
           "5": "yes",
           "6": "yes",
-          "7": "no",
+          "7": "yes",
           "8": "no",
           "9": "first",
           "10": "yes",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "05.12.2026 01:29",
+    "update": "05.12.2026 05:50",
     "today": 1796421600
   },
   "preset": {
@@ -2695,19 +2695,19 @@
         }
       }
     },
-    "updateFact": "05.12.2026 01:29"
+    "updateFact": "05.12.2026 05:50"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-05T03:50:36.157Z",
-    "attempt": 58294
+    "at": "2026-12-05T03:55:38.468Z",
+    "attempt": 58295
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "63c4f556e51fbbdea51496fafd4db6e3ef9c78f1c5549032066a8c8061417437"
+    "contentHash": "4510202a671561f9e2b2e8eb9612a1f76042e5be5de936d2b6a752ee7c8a963a"
   },
   "emergency": {
     "active": false,
