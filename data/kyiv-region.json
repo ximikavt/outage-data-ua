@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-05T06:15:30.458Z",
+  "lastUpdated": "2026-12-05T06:20:42.474Z",
   "fact": {
     "data": {
       "1796421600": {
@@ -118,9 +118,9 @@
           "7": "yes",
           "8": "yes",
           "9": "yes",
-          "10": "no",
-          "11": "no",
-          "12": "no",
+          "10": "yes",
+          "11": "yes",
+          "12": "second",
           "13": "no",
           "14": "yes",
           "15": "yes",
@@ -143,7 +143,7 @@
           "6": "yes",
           "7": "yes",
           "8": "yes",
-          "9": "yes",
+          "9": "second",
           "10": "no",
           "11": "no",
           "12": "no",
@@ -170,9 +170,9 @@
           "7": "yes",
           "8": "yes",
           "9": "yes",
-          "10": "no",
-          "11": "no",
-          "12": "no",
+          "10": "yes",
+          "11": "yes",
+          "12": "second",
           "13": "yes",
           "14": "yes",
           "15": "yes",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "05.12.2026 06:22",
+    "update": "05.12.2026 08:15",
     "today": 1796421600
   },
   "preset": {
@@ -2695,19 +2695,19 @@
         }
       }
     },
-    "updateFact": "05.12.2026 06:22"
+    "updateFact": "05.12.2026 08:15"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-05T06:15:30.458Z",
-    "attempt": 58323
+    "at": "2026-12-05T06:20:42.474Z",
+    "attempt": 58324
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "59ba46538ce0ecd2a177713df10abd19d0b071e75b22aa58338a2848a892866c"
+    "contentHash": "205d54016606f6694d00585c39642954cdfc71fc75f98b8430a0133a76e0d220"
   },
   "emergency": {
     "active": false,
