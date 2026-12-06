@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-06T17:20:38.505Z",
+  "lastUpdated": "2026-12-06T17:25:33.015Z",
   "fact": {
     "data": {
       "1796508000": {
@@ -79,8 +79,8 @@
           "20": "yes",
           "21": "yes",
           "22": "yes",
-          "23": "yes",
-          "24": "yes"
+          "23": "second",
+          "24": "no"
         },
         "GPV2.2": {
           "1": "yes",
@@ -105,7 +105,7 @@
           "20": "yes",
           "21": "yes",
           "22": "yes",
-          "23": "second",
+          "23": "no",
           "24": "no"
         },
         "GPV3.1": {
@@ -181,9 +181,9 @@
           "18": "no",
           "19": "no",
           "20": "no",
-          "21": "first",
-          "22": "yes",
-          "23": "yes",
+          "21": "no",
+          "22": "no",
+          "23": "first",
           "24": "yes"
         },
         "GPV4.2": {
@@ -235,8 +235,8 @@
           "20": "yes",
           "21": "no",
           "22": "no",
-          "23": "first",
-          "24": "yes"
+          "23": "no",
+          "24": "no"
         },
         "GPV5.2": {
           "1": "no",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "06.12.2026 10:17",
+    "update": "06.12.2026 19:24",
     "today": 1796508000
   },
   "preset": {
@@ -2695,19 +2695,19 @@
         }
       }
     },
-    "updateFact": "06.12.2026 10:17"
+    "updateFact": "06.12.2026 19:24"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-06T17:20:38.505Z",
-    "attempt": 58744
+    "at": "2026-12-06T17:25:33.015Z",
+    "attempt": 58745
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "720eeefe1a31e4dfb800606e87470bb9fc0ee97dc4a34de78d736aa830d5f2e9"
+    "contentHash": "61de79e1ebf30cbe9c7c04a322e90f27a259d68df60ea9b5084e6185492ff5a1"
   },
   "emergency": {
     "active": false,
