@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-07T21:25:44.928Z",
+  "lastUpdated": "2026-12-07T21:30:32.424Z",
   "fact": {
     "data": {
       "1796594400": {
@@ -54,7 +54,7 @@
           "21": "no",
           "22": "no",
           "23": "no",
-          "24": "no"
+          "24": "first"
         },
         "GPV2.1": {
           "1": "no",
@@ -386,18 +386,18 @@
           "13": "yes",
           "14": "yes",
           "15": "yes",
-          "16": "yes",
+          "16": "no",
           "17": "no",
           "18": "no",
           "19": "no",
           "20": "no",
-          "21": "no",
-          "22": "no",
+          "21": "first",
+          "22": "yes",
           "23": "yes",
           "24": "yes"
         },
         "GPV2.2": {
-          "1": "yes",
+          "1": "no",
           "2": "yes",
           "3": "yes",
           "4": "yes",
@@ -412,13 +412,13 @@
           "13": "yes",
           "14": "yes",
           "15": "yes",
-          "16": "no",
+          "16": "yes",
           "17": "no",
           "18": "no",
           "19": "no",
           "20": "no",
-          "21": "first",
-          "22": "yes",
+          "21": "no",
+          "22": "no",
           "23": "yes",
           "24": "yes"
         },
@@ -632,7 +632,7 @@
         }
       }
     },
-    "update": "07.12.2026 22:16",
+    "update": "07.12.2026 23:23",
     "today": 1796594400
   },
   "preset": {
@@ -3009,19 +3009,19 @@
         }
       }
     },
-    "updateFact": "07.12.2026 22:16"
+    "updateFact": "07.12.2026 23:23"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-07T21:25:44.928Z",
-    "attempt": 59075
+    "at": "2026-12-07T21:30:32.424Z",
+    "attempt": 59076
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "a9f5e698d7d8e13a0763e1b2028ec325c781454452ce433624e3fb3de3c95f9c"
+    "contentHash": "ec75b42d24e44fa0b0c2671d6d8b4ce8e20a1a86298413aa72d24c01bc8e2744"
   },
   "emergency": {
     "active": false,
