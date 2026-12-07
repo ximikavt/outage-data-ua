@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-07T22:55:49.815Z",
+  "lastUpdated": "2026-12-07T23:00:46.862Z",
   "fact": {
     "data": {
       "1796680800": {
@@ -58,8 +58,8 @@
         },
         "GPV2.1": {
           "1": "no",
-          "2": "no",
-          "3": "first",
+          "2": "yes",
+          "3": "yes",
           "4": "yes",
           "5": "yes",
           "6": "yes",
@@ -84,8 +84,8 @@
         },
         "GPV2.2": {
           "1": "no",
-          "2": "no",
-          "3": "first",
+          "2": "yes",
+          "3": "yes",
           "4": "yes",
           "5": "yes",
           "6": "yes",
@@ -111,7 +111,7 @@
         "GPV3.1": {
           "1": "no",
           "2": "no",
-          "3": "no",
+          "3": "first",
           "4": "yes",
           "5": "yes",
           "6": "yes",
@@ -137,7 +137,7 @@
         "GPV3.2": {
           "1": "no",
           "2": "no",
-          "3": "no",
+          "3": "first",
           "4": "yes",
           "5": "yes",
           "6": "yes",
@@ -164,7 +164,7 @@
           "1": "no",
           "2": "no",
           "3": "no",
-          "4": "first",
+          "4": "yes",
           "5": "yes",
           "6": "yes",
           "7": "yes",
@@ -190,7 +190,7 @@
           "1": "no",
           "2": "no",
           "3": "no",
-          "4": "first",
+          "4": "yes",
           "5": "yes",
           "6": "yes",
           "7": "yes",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "08.12.2026 00:35",
+    "update": "08.12.2026 00:56",
     "today": 1796680800
   },
   "preset": {
@@ -2695,19 +2695,19 @@
         }
       }
     },
-    "updateFact": "08.12.2026 00:35"
+    "updateFact": "08.12.2026 00:56"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-07T22:55:49.815Z",
-    "attempt": 59093
+    "at": "2026-12-07T23:00:46.862Z",
+    "attempt": 59094
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "4c5feb0b11d69b0d906c3b56b92be912a059e535a269078223c65ea51a5c9a16"
+    "contentHash": "3124a0b7b15c68609e73cdc1fe3cc42c4aa32dbf53fb35c11b2997e0d04315da"
   },
   "emergency": {
     "active": false,
