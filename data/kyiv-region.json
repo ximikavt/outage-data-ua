@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-09T16:40:38.157Z",
+  "lastUpdated": "2026-12-09T16:45:35.304Z",
   "fact": {
     "data": {
       "1796767200": {
@@ -129,7 +129,7 @@
           "18": "no",
           "19": "no",
           "20": "no",
-          "21": "first",
+          "21": "no",
           "22": "yes",
           "23": "yes",
           "24": "yes"
@@ -155,8 +155,8 @@
           "18": "no",
           "19": "no",
           "20": "no",
-          "21": "first",
-          "22": "yes",
+          "21": "no",
+          "22": "first",
           "23": "yes",
           "24": "yes"
         },
@@ -182,7 +182,7 @@
           "19": "second",
           "20": "no",
           "21": "no",
-          "22": "yes",
+          "22": "first",
           "23": "yes",
           "24": "yes"
         },
@@ -285,8 +285,8 @@
           "18": "yes",
           "19": "yes",
           "20": "yes",
-          "21": "second",
-          "22": "no",
+          "21": "yes",
+          "22": "second",
           "23": "no",
           "24": "no"
         },
@@ -311,14 +311,14 @@
           "18": "yes",
           "19": "yes",
           "20": "yes",
-          "21": "second",
-          "22": "no",
+          "21": "yes",
+          "22": "second",
           "23": "no",
           "24": "no"
         }
       }
     },
-    "update": "09.12.2026 18:21",
+    "update": "09.12.2026 18:40",
     "today": 1796767200
   },
   "preset": {
@@ -2695,19 +2695,19 @@
         }
       }
     },
-    "updateFact": "09.12.2026 18:21"
+    "updateFact": "09.12.2026 18:40"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-09T16:40:38.157Z",
-    "attempt": 59594
+    "at": "2026-12-09T16:45:35.304Z",
+    "attempt": 59595
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "29fd346ec40283cefc736eae8cda0dc608b92aaeccaf387966c17b5c61bea647"
+    "contentHash": "16a13163480a425aef399590ea9b442e8675c04e86d951ad5730940174e74baa"
   },
   "emergency": {
     "active": false,
