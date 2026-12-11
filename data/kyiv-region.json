@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-11T04:35:32.938Z",
+  "lastUpdated": "2026-12-11T04:40:46.149Z",
   "fact": {
     "data": {
       "1796940000": {
@@ -11,8 +11,8 @@
           "4": "yes",
           "5": "yes",
           "6": "yes",
-          "7": "yes",
-          "8": "second",
+          "7": "second",
+          "8": "no",
           "9": "no",
           "10": "no",
           "11": "no",
@@ -38,7 +38,7 @@
           "5": "yes",
           "6": "yes",
           "7": "yes",
-          "8": "second",
+          "8": "yes",
           "9": "no",
           "10": "no",
           "11": "no",
@@ -65,7 +65,7 @@
           "6": "yes",
           "7": "yes",
           "8": "yes",
-          "9": "second",
+          "9": "no",
           "10": "no",
           "11": "no",
           "12": "no",
@@ -221,7 +221,7 @@
           "6": "yes",
           "7": "no",
           "8": "no",
-          "9": "no",
+          "9": "first",
           "10": "yes",
           "11": "yes",
           "12": "yes",
@@ -273,7 +273,7 @@
           "6": "no",
           "7": "no",
           "8": "no",
-          "9": "yes",
+          "9": "first",
           "10": "yes",
           "11": "yes",
           "12": "yes",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "11.12.2026 04:32",
+    "update": "11.12.2026 06:34",
     "today": 1796940000
   },
   "preset": {
@@ -2695,19 +2695,19 @@
         }
       }
     },
-    "updateFact": "11.12.2026 04:32"
+    "updateFact": "11.12.2026 06:34"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-11T04:35:32.938Z",
-    "attempt": 60022
+    "at": "2026-12-11T04:40:46.149Z",
+    "attempt": 60023
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "fe59286bf73c514c36c9934c10282765ca73121e0b0c026025dc000f08d091fc"
+    "contentHash": "f65647429ec37a4ba311d9ba71511d6b083ed5a98c7c76b256b71f7a7b44e2b3"
   },
   "emergency": {
     "active": false,
