@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-12T12:10:37.165Z",
+  "lastUpdated": "2026-12-12T12:15:36.882Z",
   "fact": {
     "data": {
       "1797026400": {
@@ -131,7 +131,7 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "yes",
+          "23": "no",
           "24": "yes"
         },
         "GPV3.2": {
@@ -208,8 +208,8 @@
           "19": "no",
           "20": "no",
           "21": "no",
-          "22": "no",
-          "23": "no",
+          "22": "first",
+          "23": "yes",
           "24": "yes"
         },
         "GPV5.1": {
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "12.12.2026 14:02",
+    "update": "12.12.2026 14:09",
     "today": 1797026400
   },
   "preset": {
@@ -2695,19 +2695,19 @@
         }
       }
     },
-    "updateFact": "12.12.2026 14:02"
+    "updateFact": "12.12.2026 14:09"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-12T12:10:37.165Z",
-    "attempt": 60400
+    "at": "2026-12-12T12:15:36.882Z",
+    "attempt": 60401
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "293ece86e2366c8180af935fc3e1f87c570babbb0603654b04c56aecf14c035c"
+    "contentHash": "e50c02ed60ca9c3d543587ae2dada89fb1970156cfef3d0e2a51aea0e90d6d9b"
   },
   "emergency": {
     "active": true,
