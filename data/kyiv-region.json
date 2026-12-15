@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-15T02:05:37.018Z",
+  "lastUpdated": "2026-12-15T03:36:01.401Z",
   "fact": {
     "data": {
       "1797285600": {
@@ -89,8 +89,8 @@
           "4": "yes",
           "5": "yes",
           "6": "yes",
-          "7": "no",
-          "8": "no",
+          "7": "yes",
+          "8": "yes",
           "9": "no",
           "10": "no",
           "11": "no",
@@ -218,7 +218,7 @@
           "3": "second",
           "4": "no",
           "5": "no",
-          "6": "no",
+          "6": "first",
           "7": "yes",
           "8": "yes",
           "9": "no",
@@ -244,7 +244,7 @@
           "3": "second",
           "4": "no",
           "5": "no",
-          "6": "no",
+          "6": "first",
           "7": "yes",
           "8": "yes",
           "9": "yes",
@@ -271,7 +271,7 @@
           "4": "no",
           "5": "no",
           "6": "no",
-          "7": "first",
+          "7": "yes",
           "8": "yes",
           "9": "yes",
           "10": "yes",
@@ -297,7 +297,7 @@
           "4": "no",
           "5": "no",
           "6": "no",
-          "7": "first",
+          "7": "yes",
           "8": "yes",
           "9": "yes",
           "10": "yes",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "15.12.2026 03:54",
+    "update": "15.12.2026 05:14",
     "today": 1797285600
   },
   "preset": {
@@ -2695,19 +2695,19 @@
         }
       }
     },
-    "updateFact": "15.12.2026 03:54"
+    "updateFact": "15.12.2026 05:14"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T02:05:37.018Z",
-    "attempt": 61142
+    "at": "2026-12-15T03:36:01.401Z",
+    "attempt": 61143
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "e9c552a137f56c24563da18ffe4d662d20e6a08e2a332e35b9d6e70836d14fd9"
+    "contentHash": "b032284709444ef6ccfc55bbdf64268427f48c41a6def08b4106ae90a9452507"
   },
   "emergency": {
     "active": true,
