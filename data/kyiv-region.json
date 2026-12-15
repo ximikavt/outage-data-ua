@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-15T09:55:36.127Z",
+  "lastUpdated": "2026-12-15T10:00:39.951Z",
   "fact": {
     "data": {
       "1797285600": {
@@ -122,9 +122,9 @@
           "11": "no",
           "12": "no",
           "13": "no",
-          "14": "no",
-          "15": "yes",
-          "16": "yes",
+          "14": "second",
+          "15": "no",
+          "16": "first",
           "17": "yes",
           "18": "yes",
           "19": "second",
@@ -175,12 +175,12 @@
           "12": "no",
           "13": "no",
           "14": "no",
-          "15": "no",
-          "16": "no",
+          "15": "yes",
+          "16": "second",
           "17": "first",
           "18": "yes",
           "19": "yes",
-          "20": "yes",
+          "20": "first",
           "21": "second",
           "22": "no",
           "23": "no",
@@ -206,7 +206,7 @@
           "17": "yes",
           "18": "yes",
           "19": "yes",
-          "20": "no",
+          "20": "second",
           "21": "no",
           "22": "no",
           "23": "no",
@@ -303,7 +303,7 @@
           "10": "no",
           "11": "first",
           "12": "yes",
-          "13": "no",
+          "13": "second",
           "14": "no",
           "15": "no",
           "16": "no",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "15.12.2026 08:26",
+    "update": "15.12.2026 11:53",
     "today": 1797285600
   },
   "preset": {
@@ -2695,19 +2695,19 @@
         }
       }
     },
-    "updateFact": "15.12.2026 08:26"
+    "updateFact": "15.12.2026 11:53"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T09:55:36.127Z",
-    "attempt": 61219
+    "at": "2026-12-15T10:00:39.950Z",
+    "attempt": 61220
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "f36107a53bad968243fc2adc1db56cca55fa08d1e27c7b8289a5491a96b8d668"
+    "contentHash": "b24b9c2a77c88506272d7f26187b222a2e3fb35852550c3e1e192601702f03d0"
   },
   "emergency": {
     "active": true,
