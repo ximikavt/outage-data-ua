@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-16T11:05:45.166Z",
+  "lastUpdated": "2026-12-16T11:17:43.780Z",
   "fact": {
     "data": {
       "1797372000": {
@@ -2698,12 +2698,12 @@
     "updateFact": "16.12.2026 07:56"
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 422,
-    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua/outage-data-ua/outputs/kyiv-region.html",
-    "at": "2026-12-16T11:10:38.256Z",
-    "attempt": 61520
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-16T11:17:43.780Z",
+    "attempt": 61521
   },
   "meta": {
     "schemaVersion": "1.0.0",
