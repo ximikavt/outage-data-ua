@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-16T17:35:38.650Z",
+  "lastUpdated": "2026-12-16T17:40:35.094Z",
   "fact": {
     "data": {
       "1797372000": {
@@ -183,8 +183,8 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "yes",
-          "24": "yes"
+          "23": "no",
+          "24": "no"
         },
         "GPV4.2": {
           "1": "yes",
@@ -209,8 +209,8 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "yes",
-          "24": "yes"
+          "23": "no",
+          "24": "no"
         },
         "GPV5.1": {
           "1": "no",
@@ -233,8 +233,8 @@
           "18": "yes",
           "19": "yes",
           "20": "yes",
-          "21": "yes",
-          "22": "second",
+          "21": "no",
+          "22": "no",
           "23": "no",
           "24": "no"
         },
@@ -259,7 +259,7 @@
           "18": "yes",
           "19": "yes",
           "20": "yes",
-          "21": "second",
+          "21": "no",
           "22": "no",
           "23": "no",
           "24": "no"
@@ -311,14 +311,14 @@
           "18": "first",
           "19": "yes",
           "20": "yes",
-          "21": "yes",
-          "22": "second",
+          "21": "second",
+          "22": "no",
           "23": "no",
           "24": "no"
         }
       }
     },
-    "update": "16.12.2026 14:10",
+    "update": "16.12.2026 19:37",
     "today": 1797372000
   },
   "preset": {
@@ -2695,19 +2695,19 @@
         }
       }
     },
-    "updateFact": "16.12.2026 14:10"
+    "updateFact": "16.12.2026 19:37"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-16T17:35:38.650Z",
-    "attempt": 61597
+    "at": "2026-12-16T17:40:35.094Z",
+    "attempt": 61598
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "a90e3ac61f32a6a684c6b8d49bd3afcc3dd2f2bd26d801cec92f33433ad8946b"
+    "contentHash": "6664de7290fbaaa9a904c0fabe3c97662d567c4997d6293ee4b3ebc4f3fc2122"
   },
   "emergency": {
     "active": true,
