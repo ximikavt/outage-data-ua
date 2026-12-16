@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-16T01:05:38.250Z",
+  "lastUpdated": "2026-12-16T01:10:36.423Z",
   "fact": {
     "data": {
       "1797372000": {
@@ -12,8 +12,8 @@
           "5": "no",
           "6": "no",
           "7": "no",
-          "8": "no",
-          "9": "first",
+          "8": "first",
+          "9": "yes",
           "10": "yes",
           "11": "yes",
           "12": "yes",
@@ -38,10 +38,10 @@
           "5": "no",
           "6": "no",
           "7": "no",
-          "8": "no",
-          "9": "no",
-          "10": "no",
-          "11": "first",
+          "8": "first",
+          "9": "yes",
+          "10": "yes",
+          "11": "yes",
           "12": "yes",
           "13": "yes",
           "14": "no",
@@ -49,9 +49,9 @@
           "16": "no",
           "17": "no",
           "18": "no",
-          "19": "first",
-          "20": "yes",
-          "21": "yes",
+          "19": "no",
+          "20": "no",
+          "21": "first",
           "22": "yes",
           "23": "yes",
           "24": "yes"
@@ -64,8 +64,8 @@
           "5": "no",
           "6": "no",
           "7": "no",
-          "8": "first",
-          "9": "yes",
+          "8": "no",
+          "9": "first",
           "10": "yes",
           "11": "yes",
           "12": "yes",
@@ -75,9 +75,9 @@
           "16": "no",
           "17": "no",
           "18": "no",
-          "19": "no",
-          "20": "no",
-          "21": "no",
+          "19": "first",
+          "20": "yes",
+          "21": "second",
           "22": "yes",
           "23": "yes",
           "24": "yes"
@@ -86,14 +86,14 @@
           "1": "yes",
           "2": "yes",
           "3": "yes",
-          "4": "no",
-          "5": "no",
-          "6": "no",
+          "4": "yes",
+          "5": "yes",
+          "6": "yes",
           "7": "no",
-          "8": "first",
-          "9": "yes",
-          "10": "yes",
-          "11": "yes",
+          "8": "no",
+          "9": "no",
+          "10": "no",
+          "11": "first",
           "12": "yes",
           "13": "yes",
           "14": "yes",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "16.12.2026 00:31",
+    "update": "16.12.2026 03:05",
     "today": 1797372000
   },
   "preset": {
@@ -2695,19 +2695,19 @@
         }
       }
     },
-    "updateFact": "16.12.2026 00:31"
+    "updateFact": "16.12.2026 03:05"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-16T01:05:38.250Z",
-    "attempt": 61399
+    "at": "2026-12-16T01:10:36.422Z",
+    "attempt": 61400
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "917aa2c2d44616746cb5a9efac9abe97082e7bbde6ddad8ca9534c53ccb626c3"
+    "contentHash": "54d50a97fd45e2febc3910be1c17710c6f49d651beece78ebb81dd93aac22973"
   },
   "emergency": {
     "active": true,
