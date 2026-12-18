@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-18T18:20:30.701Z",
+  "lastUpdated": "2026-12-18T18:25:32.359Z",
   "fact": {
     "data": {
       "1797544800": {
@@ -25,9 +25,9 @@
           "18": "yes",
           "19": "second",
           "20": "no",
-          "21": "no",
-          "22": "no",
-          "23": "first",
+          "21": "first",
+          "22": "yes",
+          "23": "yes",
           "24": "yes"
         },
         "GPV1.2": {
@@ -53,7 +53,7 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "no",
+          "23": "yes",
           "24": "yes"
         },
         "GPV2.1": {
@@ -79,7 +79,7 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "first",
+          "23": "yes",
           "24": "yes"
         },
         "GPV2.2": {
@@ -105,7 +105,7 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "no",
+          "23": "first",
           "24": "no"
         },
         "GPV3.1": {
@@ -131,7 +131,7 @@
           "20": "yes",
           "21": "yes",
           "22": "yes",
-          "23": "second",
+          "23": "yes",
           "24": "no"
         },
         "GPV3.2": {
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "18.12.2026 19:54",
+    "update": "18.12.2026 20:21",
     "today": 1797544800
   },
   "preset": {
@@ -2695,19 +2695,19 @@
         }
       }
     },
-    "updateFact": "18.12.2026 19:54"
+    "updateFact": "18.12.2026 20:21"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T18:20:30.701Z",
-    "attempt": 62178
+    "at": "2026-12-18T18:25:32.358Z",
+    "attempt": 62179
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "9e9f2f19a427e4e240f039dd7679f8a4f999d74d60c07004e7c3ff72826bb044"
+    "contentHash": "aa47c0706f82e55d215ea1fd73ee434c4a9994a69e9a86f293d0dc4bfd16071a"
   },
   "emergency": {
     "active": false,
