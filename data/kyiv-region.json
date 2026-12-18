@@ -2698,12 +2698,12 @@
     "updateFact": "18.12.2026 08:47"
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-18T08:25:28.922Z",
-    "attempt": 62059
+    "status": "error",
+    "ok": false,
+    "code": 422,
+    "message": "Marker `DisconSchedule.fact =` not found in /home/runner/work/outage-data-ua/outage-data-ua/outputs/kyiv-region.html",
+    "at": "2026-12-18T08:31:29.002Z",
+    "attempt": 62060
   },
   "meta": {
     "schemaVersion": "1.0.0",
