@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-19T19:45:39.700Z",
+  "lastUpdated": "2026-12-19T19:50:36.019Z",
   "fact": {
     "data": {
       "1797631200": {
@@ -527,8 +527,8 @@
           "24": "yes"
         },
         "GPV5.1": {
-          "1": "no",
-          "2": "no",
+          "1": "yes",
+          "2": "yes",
           "3": "yes",
           "4": "yes",
           "5": "yes",
@@ -549,7 +549,7 @@
           "20": "yes",
           "21": "no",
           "22": "no",
-          "23": "second",
+          "23": "no",
           "24": "yes"
         },
         "GPV5.2": {
@@ -561,7 +561,7 @@
           "6": "yes",
           "7": "yes",
           "8": "yes",
-          "9": "second",
+          "9": "no",
           "10": "no",
           "11": "no",
           "12": "no",
@@ -601,19 +601,19 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "first",
+          "23": "yes",
           "24": "yes"
         },
         "GPV6.2": {
-          "1": "yes",
-          "2": "yes",
+          "1": "no",
+          "2": "no",
           "3": "yes",
           "4": "yes",
           "5": "yes",
           "6": "yes",
           "7": "yes",
           "8": "yes",
-          "9": "first",
+          "9": "yes",
           "10": "yes",
           "11": "yes",
           "12": "yes",
@@ -632,7 +632,7 @@
         }
       }
     },
-    "update": "19.12.2026 21:36",
+    "update": "19.12.2026 21:42",
     "today": 1797631200
   },
   "preset": {
@@ -3009,19 +3009,19 @@
         }
       }
     },
-    "updateFact": "19.12.2026 21:36"
+    "updateFact": "19.12.2026 21:42"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T19:45:39.700Z",
-    "attempt": 62480
+    "at": "2026-12-19T19:50:36.019Z",
+    "attempt": 62481
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "17772bd6a8d13e20bd981fb0a1d970de66a9f1af171db26aa58aafbf2250a06e"
+    "contentHash": "bfed2c01288355eb88decbaadf1dec3596e887b2dbb9fe90ef2b58f204f1609d"
   },
   "emergency": {
     "active": false,
