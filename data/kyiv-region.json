@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-19T06:10:29.181Z",
+  "lastUpdated": "2026-12-19T06:15:31.549Z",
   "fact": {
     "data": {
       "1797631200": {
@@ -14,7 +14,7 @@
           "7": "yes",
           "8": "second",
           "9": "yes",
-          "10": "no",
+          "10": "second",
           "11": "no",
           "12": "first",
           "13": "yes",
@@ -40,7 +40,7 @@
           "7": "yes",
           "8": "yes",
           "9": "yes",
-          "10": "no",
+          "10": "second",
           "11": "no",
           "12": "first",
           "13": "yes",
@@ -66,7 +66,7 @@
           "7": "yes",
           "8": "yes",
           "9": "yes",
-          "10": "first",
+          "10": "yes",
           "11": "yes",
           "12": "yes",
           "13": "yes",
@@ -92,7 +92,7 @@
           "7": "yes",
           "8": "no",
           "9": "yes",
-          "10": "first",
+          "10": "yes",
           "11": "yes",
           "12": "yes",
           "13": "yes",
@@ -118,7 +118,7 @@
           "7": "yes",
           "8": "yes",
           "9": "yes",
-          "10": "no",
+          "10": "second",
           "11": "no",
           "12": "no",
           "13": "first",
@@ -144,7 +144,7 @@
           "7": "yes",
           "8": "yes",
           "9": "yes",
-          "10": "no",
+          "10": "second",
           "11": "no",
           "12": "no",
           "13": "no",
@@ -196,7 +196,7 @@
           "7": "yes",
           "8": "yes",
           "9": "yes",
-          "10": "no",
+          "10": "second",
           "11": "no",
           "12": "no",
           "13": "no",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "19.12.2026 08:01",
+    "update": "19.12.2026 08:08",
     "today": 1797631200
   },
   "preset": {
@@ -2695,19 +2695,19 @@
         }
       }
     },
-    "updateFact": "19.12.2026 08:01"
+    "updateFact": "19.12.2026 08:08"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T06:10:29.181Z",
-    "attempt": 62317
+    "at": "2026-12-19T06:15:31.549Z",
+    "attempt": 62318
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "97d37ececfbe8c51e82ac4ecb441a197ea6de6ab388b4a54d49c78603109bfb8"
+    "contentHash": "c0c124cd03fbfb26ecb461f0c18fb68af9efbcd0944a3c3b7d9dae4423d6d430"
   },
   "emergency": {
     "active": false,
