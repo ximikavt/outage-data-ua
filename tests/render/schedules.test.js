@@ -42,7 +42,7 @@ async function view(template, data, check, day = 'today', diff) {
     if (diff) await page.addInitScript({ path: path.join(root, 'plugins/renderers/diff/draw.js') });
     await page.goto(`${baseURL}/plugins/renderers/${template}/template.html?day=${day}`);
     if (diff) await page.addStyleTag({ path: path.join(root, 'plugins/renderers/diff/draw.css') });
-    const selector = template === 'summary' ? '.summary-card' : template === 'groups' || template === 'week' ? '#matrix' : '#today';
+    const selector = template === 'summary' ? '.summary-card' : template === 'bubbles' ? '#bubbles' : template === 'groups' || template === 'week' ? '#matrix' : '#today';
     await page.waitForSelector(`${selector}[data-schedule-ready="true"]`, { timeout: 3000 });
     assert.deepEqual(errors, []);
     await check(page);
@@ -59,6 +59,43 @@ test('incident snapshot shows missing data and separates source and received tim
     const timestamp = await page.locator('#lastUpdated').textContent();
     assert.match(timestamp, /Оновлення розкладу в джерелі: 28\.10\.2026 23:35/);
     assert.match(timestamp, /Дані отримано: 30\.10\.2026,? 00:01/);
+  });
+
+  test('emergency announcements show a notice only when outages are active', async t => {
+    const fixture = { ...withSchedule(allYes()), attention: { text: 'У кількох районах введені екстрені відключення. Графіки не діють.' } };
+    await view('emergency', fixture, async page => {
+      assert.equal(await page.locator('.emergency-notice-title').textContent(), '⚠ Екстрені відключення — графіки не діють');
+      assert.equal(await page.locator('.emergency-notice-text').textContent(), 'У кількох районах введені екстрені відключення.');
+    });
+    await view('summary', fixture, async page => {
+      assert.equal(await page.locator('.emergency-notice-compact').count(), 1);
+      assert.equal(await page.locator('.emergency-notice-text').count(), 0);
+    });
+    await view('summary', fixture, async page => {
+      assert.equal(await page.locator('.emergency-notice').count(), 0);
+    }, 'tomorrow');
+    await view('bubbles', fixture, async page => {
+      assert.equal(await page.locator('.emergency-notice-title').textContent(), '⚠ Екстрені відключення — графіки не діють');
+    });
+    await view('bubbles', fixture, async page => {
+      assert.equal(await page.locator('.emergency-notice').count(), 0);
+    }, 'tomorrow');
+    await view('full', { ...fixture, attention: { text: 'Введені екстрені відключення.' } }, async page => {
+      assert.equal(await page.locator('.emergency-notice-title').textContent(), '⚠ Діють екстрені відключення');
+    });
+    await view('groups', fixture, async page => {
+      assert.equal(await page.locator('.emergency-notice').count(), 0);
+    }, 'tomorrow');
+    for (const text of [
+      'Вживаємо заходів, щоб уникнути екстрених відключень.',
+      'Діють погодинні графіки відключень.',
+    ]) {
+      await t.test(text, async () => {
+        await view('emergency', { ...fixture, attention: { text } }, async page => {
+          assert.equal(await page.locator('.emergency-notice').count(), 0);
+        });
+      });
+    }
   });
 });
 

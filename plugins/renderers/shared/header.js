@@ -1,3 +1,5 @@
+import { renderEmergencyNotice } from './emergency-notice.js';
+
 const receivedTime = new Intl.DateTimeFormat('uk-UA', {
   timeZone: 'Europe/Kyiv', day: '2-digit', month: '2-digit', year: 'numeric',
   hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
@@ -19,7 +21,7 @@ export function groupLabel(preset, key) {
   return name.replace(/^Черга(?=\s|:|$)/u, 'Група');
 }
 
-export function renderHeader({ data, region, gpvKey, theme }, { allGroups = false } = {}) {
+export function renderHeader({ data, region, gpvKey, theme, day }, { allGroups = false } = {}) {
   document.body.classList.toggle('theme-dark', theme === 'dark');
   const heading = document.querySelector('.container > h1');
   if (region) {
@@ -35,4 +37,5 @@ export function renderHeader({ data, region, gpvKey, theme }, { allGroups = fals
   }
 
   document.getElementById('lastUpdated').textContent = updatedLabel(data);
+  renderEmergencyNotice(data, { day });
 }
