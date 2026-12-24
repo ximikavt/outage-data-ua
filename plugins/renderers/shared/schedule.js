@@ -102,5 +102,5 @@ export function dayInputs(data, { gpvKey, dayArg }) {
 
 export async function loadDay() {
   const { data, gpvKey, day, theme } = await loadSchedule();
-  return { ...dayInputs(data, { gpvKey, dayArg: day }), theme };
+  return { ...dayInputs(data, { gpvKey, dayArg: day }), attention: data.attention, day, theme };
 }

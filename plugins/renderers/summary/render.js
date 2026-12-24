@@ -1,4 +1,5 @@
 import { formatUkDate, loadDay } from '../shared/schedule.js';
+import { renderEmergencyNotice } from '../shared/emergency-notice.js';
 
 function intervalsFor(hours) {
   const confirmed = [];
@@ -36,7 +37,7 @@ function showStatus(text, badge, classes, lines = ['—']) {
   card.append(section);
 }
 
-const { region, group, epoch, hours, status, theme } = await loadDay();
+const { region, group, epoch, hours, status, theme, attention, day } = await loadDay();
 document.body.classList.toggle('theme-dark', theme === 'dark');
 const card = document.querySelector('.summary-card');
 card.dataset.scheduleStatus = status;
@@ -56,4 +57,5 @@ if (status !== 'complete') {
   if (confirmed.length) showStatus('світло буде відсутнє', 'OFF', 'legend-box state-no badge-off', lines(confirmed));
   if (possible.length) showStatus('можливі відключення', '?', 'badge-possible', lines(possible));
 }
+renderEmergencyNotice({ attention }, { day, compact: true });
 card.dataset.scheduleReady = 'true';

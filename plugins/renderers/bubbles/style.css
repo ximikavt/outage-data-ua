@@ -16,6 +16,25 @@ body {
   padding: 28px 44px 40px;
 }
 
+.emergency-notice {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 14px 0 0;
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #7a1a12;
+  background: #fdecec;
+  border: 1px solid #d92d20;
+  border-left-width: 5px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.emergency-notice-title { font-size: 16px; }
+
 header {
   display: flex;
   justify-content: space-between;

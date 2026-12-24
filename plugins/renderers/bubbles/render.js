@@ -1,4 +1,5 @@
 import { loadDay } from '../shared/schedule.js';
+import { renderEmergencyNotice } from '../shared/emergency-notice.js';
 
 const halves = new Map([
   ['yes', ['on', 'on']],
@@ -22,7 +23,7 @@ function durationText(slots) {
 }
 
 async function render() {
-  const { region, group, epoch, hours } = await loadDay();
+  const { region, group, epoch, hours, attention, day } = await loadDay();
   document.querySelector('#region').textContent = region;
   document.querySelector('h1').textContent = 'Черга ' + group;
   if (epoch !== null) {
@@ -48,6 +49,7 @@ async function render() {
   document.querySelector('#duration').textContent = durationText(slots);
   document.querySelector('footer .possible').hidden = !slots.includes('possible');
   document.querySelector('footer .unknown').hidden = !slots.includes('unknown');
+  renderEmergencyNotice({ attention }, { day });
   document.querySelector('#bubbles').dataset.scheduleReady = 'true';
 }
 
